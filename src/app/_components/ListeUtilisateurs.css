@@ -1,0 +1,62 @@
+.ListeUtilisateurs {
+  margin: 24px auto;
+  padding: 16px;
+  max-width: 1000px;
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+}
+
+.unUtilisateur {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background: linear-gradient(180deg, #171a21, #12141a);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 12px;
+  color: var(--text);
+  text-decoration: none;
+  transition: transform 160ms ease, box-shadow 160ms ease, border-color 160ms ease;
+}
+
+.unUtilisateur:hover {
+  transform: translateY(-2px);
+  border-color: rgba(139,92,246,0.35);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.35);
+}
+
+.avatarUser {
+  width: 44px;
+  height: 44px;
+  flex: 0 0 44px;
+  border-radius: 50%;
+  background: linear-gradient(180deg, var(--accent), var(--accent-2));
+  color: var(--text);
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,0.12);
+}
+
+.avatarUser img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.userInfos {
+  display: grid;
+  gap: 2px;
+}
+
+.userName {
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.userEmail {
+  font-size: 0.9rem;
+  color: var(--muted);
+}

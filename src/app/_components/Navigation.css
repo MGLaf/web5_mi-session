@@ -1,0 +1,69 @@
+/* ========= Conteneur global ========= */
+.conteneurNav {
+  background: linear-gradient(180deg, #15171c, #0e0f12);
+  padding: 12px 20px;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  box-shadow: 0 4px 18px rgba(0,0,0,0.25);
+}
+
+/* ========= Wrapper du nav interne ========= */
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* ========= Groupe des liens gauche ========= */
+.navA {
+  display: flex;
+  gap: 18px;
+}
+
+/* ========= Liens ========= */
+a.aNav {
+  color: #e7eaf0;
+  font-size: 0.95rem;
+  font-weight: 500;
+  padding: 8px 14px;
+  border-radius: 8px;
+  background: linear-gradient(180deg, #1d1f27, #171a21);
+  border: 1px solid rgba(255,255,255,0.08);
+  text-decoration: none;
+  transition: all 160ms ease;
+}
+
+a.aNav:hover {
+  background: linear-gradient(180deg, #8b5cf6, #6d28d9);
+  border-color: rgba(139, 92, 246, 0.5);
+  box-shadow: 0 4px 14px rgba(139, 92, 246, 0.45);
+  transform: translateY(-2px);
+}
+
+/* ========= Focus pour accessibilité ========= */
+a.aNav:focus {
+  outline: 3px solid rgba(139, 92, 246, 0.5);
+  outline-offset: 2px;
+}
+
+/* ========= Zone droite (avatar + bouton déconnexion) ========= */
+.navRight {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+/* ========= Avatar rond ========= */
+.avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: linear-gradient(180deg, var(--accent), var(--accent-2)); /* Violet -> Cyan */
+  color: var(--text);
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.35);
+  border: 1px solid rgba(255,255,255,0.1);
+}
